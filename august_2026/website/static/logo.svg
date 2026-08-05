@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1f3d" />
+      <stop offset="100%" stop-color="#0d4f82" />
+    </linearGradient>
+    <linearGradient id="icon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9f1c" />
+      <stop offset="100%" stop-color="#ff3d60" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="40" fill="url(#bg)" />
+  <path d="M60 90 C60 70 90 60 120 60 C150 60 180 70 180 90 C180 110 150 120 120 120 C90 120 60 110 60 90 Z" fill="#102a43" opacity="0.8" />
+  <path d="M72 88 L92 120 L76 150 L125 128 L174 150 L158 120 L178 88 L125 110 Z" fill="url(#icon)" />
+  <circle cx="100" cy="104" r="8" fill="#fff" />
+  <circle cx="140" cy="104" r="8" fill="#fff" />
+  <path d="M112 140 Q120 148 128 140" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" />
+  <text x="120" y="210" font-family="Arial, sans-serif" font-size="28" fill="#faf0ca" text-anchor="middle" font-weight="700">Rebound</text>
+</svg>
