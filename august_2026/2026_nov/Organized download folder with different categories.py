@@ -1,6 +1,6 @@
 import os
 import shutil
-os.chdir("E:\downloads")
+os.chdir("C:\\Users\\Dell\\Downloads")
 #print(os.getcwd())
 
 #check number of files in  directory
