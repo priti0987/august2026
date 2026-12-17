@@ -1,6 +1,7 @@
+
+#password generator with user input
 import random
-import string
-total = string.ascii_letters + string.digits + string.punctuation
-length = 16
+total = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()-+"
+length = 5
 password = "".join(random.sample(total, length))
 print(password)
